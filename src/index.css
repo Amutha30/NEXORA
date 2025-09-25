@@ -56,3 +56,123 @@ html,body,#root{height:100%;margin:0;font-family:'Baloo 2','Comic Neue',cursive;
 @media(max-width:520px){
   .title-center{display:none}
 }
+/* Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #d1f7c4, #b2fab4, #fdfd96);
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+
+/* Sidebar */
+.sidebar {
+  background: #ffffffcc;
+  backdrop-filter: blur(6px);
+  padding: 1rem;
+  border-radius: 1.5rem;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.1);
+  width: 240px;
+  transition: width 0.3s;
+}
+
+.sidebar.collapsed {
+  width: 80px;
+}
+
+.sidebar-header {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-bottom: 1.5rem;
+}
+
+.sidebar-title {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #388e3c;
+}
+
+.sidebar-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.8rem 1rem;
+  margin-bottom: 0.8rem;
+  background: #e8fce4;
+  border: none;
+  border-radius: 1rem;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.sidebar-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+/* Cards */
+.card {
+  background: #fff;
+  border-radius: 1.5rem;
+  padding: 1.2rem;
+  margin-bottom: 1rem;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.section-title {
+  font-size: 1.5rem;
+  color: #2e7d32;
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+/* Leaderboard */
+.leaderboard {
+  display: grid;
+  gap: 1rem;
+}
+
+.leaderboard-card {
+  font-size: 1.1rem;
+}
+
+.rank {
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+  color: #388e3c;
+}
+
+/* Buttons */
+.btn.playful {
+  background: linear-gradient(135deg, #b2fab4, #d1f7c4);
+  border: none;
+  border-radius: 1.5rem;
+  padding: 0.8rem 1.2rem;
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 0.5rem 0;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.btn.playful:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+}
+
+.btn.playful.danger {
+  background: #ffcccb;
+  color: #b00020;
+}

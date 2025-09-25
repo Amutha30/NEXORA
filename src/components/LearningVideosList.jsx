@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import "./LearningVideosList.css";
 
 const VIDEOS = [
   {
@@ -25,14 +26,17 @@ export default function LearningVideosList() {
   const [activeVideo, setActiveVideo] = useState(null);
 
   return (
-    <div>
-      <h3>Learning Videos</h3>
-      <div className="leaderboard">
+    <div className="videos-section">
+      {/* Title */}
+      <h3 className="videos-title"></h3>
+
+      {/* Video Cards Row */}
+      <div className="videos-row">
         {VIDEOS.map(video => (
-          <div key={video.id} className="card">
-            <div style={{ fontWeight: 'bold' }}>{video.title}</div>
+          <div key={video.id} className="video-card">
+            <div className="video-name">{video.title}</div>
             <p>{video.description}</p>
-            <button className="btn" onClick={() => setActiveVideo(video)}>
+            <button className="video-btn" onClick={() => setActiveVideo(video)}>
               Watch
             </button>
           </div>
@@ -48,7 +52,9 @@ export default function LearningVideosList() {
               <source src={activeVideo.src} type="video/mp4" />
               Your browser does not support the video tag.
             </video>
-            <button className="btn" onClick={() => setActiveVideo(null)}>Close</button>
+            <button className="video-btn" onClick={() => setActiveVideo(null)}>
+              Close
+            </button>
           </div>
         </div>
       )}
